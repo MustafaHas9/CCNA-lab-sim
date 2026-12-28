@@ -1,4 +1,4 @@
-# CCNA CLI Trainer
+# CCNA lab sim
 
 An offline, single-file practice tool for Cisco IOS CLI recall, inspired by Jeremy's IT Lab *Free CCNA 200-301*
 course. The build is one `.html` file you open in Microsoft Edge: no install, no internet, no network requests. Built with Claude Code.
